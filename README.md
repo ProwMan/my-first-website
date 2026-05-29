@@ -1,6 +1,8 @@
 # first website demo
-- used h1 and pragraph and imaghe in body.
+- used h1 and pragraph and image in body.
 - used tailwind also
+- learnt how to bold and center text
+- learnt what and how to use div
 
 ## Preview
 
